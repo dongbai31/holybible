@@ -1,0 +1,67 @@
+_id,book_id,name,acronym_name
+1,Genesis,Första Moseboken,1 Mos
+2,Exodus,Andra Moseboken,2 Mos
+3,Leviticus,Tredje Moseboken,3 Mos
+4,Numbers,Fjärde Moseboken,4 Mos
+5,Deuteronomy,Femte Moseboken,5 Mos
+6,Joshua,Josua,Jos
+7,Judges,Domarboken,Dom
+8,Ruth,Rut,Rut
+9,I Samuel,Första Samuelsboken,1 Sam
+10,II Samuel,Andra Samuelsboken,2 Sam
+11,I Kings,Första Kungaboken,1 Kung
+12,II Kings,Andra Kungaboken,2 Kung
+13,I Chronicles,Första Krönikeboken,1 Krön
+14,II Chronicles,Andra Krönikeboken,2 Krön
+15,Ezra,Esra,Esr
+16,Nehemiah,Nehemja,Neh
+17,Esther,Ester,Est
+18,Job,Job,Job
+19,Psalms,Psaltaren,Ps
+20,Proverbs,Ordspråksboken,Ord
+21,Ecclesiastes,Predikaren,Pred
+22,Song of Solomon,Höga Visan,HV
+23,Isaiah,Jesaja,Jes
+24,Jeremiah,Jeremia,Jer
+25,Lamentations,Klagovisorna,Klag
+26,Ezekiel,Hesekiel,Hes
+27,Daniel,Daniel,Dan
+28,Hosea,Hosea,Hos
+29,Joel,Joel,Joel
+30,Amos,Amos,Amos
+31,Obadiah,Obadja,Ob
+32,Jonah,Jona,Jona
+33,Micah,Mika,Mik
+34,Nahum,Nahum,Nah
+35,Habakkuk,Habackuk,Hab
+36,Zephaniah,Sefanja,Sef
+37,Haggai,Haggai,Hag
+38,Zechariah,Sakarja,Sak
+39,Malachi,Malaki,Mal
+40,Matthew,Matteus,Matt
+41,Mark,Markus,Mark
+42,Luke,Lukas,Luk
+43,John,Johannes,Joh
+44,Acts,Apostlagärningarna,Apg
+45,Romans,Romarbrevet,Rom
+46,I Corinthians,Första Korinthierbrevet,1 Kor
+47,II Corinthians,Andra Korinthierbrevet,2 Kor
+48,Galatians,Galaterbrevet,Gal
+49,Ephesians,Efesierbrevet,Ef
+50,Philippians,Filipperbrevet,Fil
+51,Colossians,Kolosserbrevet,Kol
+52,I Thessalonians,Första Thessalonikerbrevet,1 Thess
+53,II Thessalonians,Andra Thessalonikerbrevet,2 Thess
+54,I Timothy,Första Timotheosbrevet,1 Tim
+55,II Timothy,Andra Timotheosbrevet,2 Tim
+56,Titus,Titusbrevet,Tit
+57,Philemon,Filemonbrevet,Filem
+58,Hebrews,Hebreerbrevet,Heb
+59,James,Jakobsbrevet,Jak
+60,I Peter,Första Petrusbrevet,1 Petr
+61,II Peter,Andra Petrusbrevet,2 Petr
+62,I John,Första Johannesbrevet,1 Joh
+63,II John,Andra Johannesbrevet,2 Joh
+64,III John,Tredje Johannesbrevet,3 Joh
+65,Jude,Judasbrevet,Jud
+66,Revelation of John,Uppenbarelseboken,Upp

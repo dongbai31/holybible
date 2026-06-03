@@ -1,0 +1,67 @@
+_id,book_id,name,acronym_name
+1,Genesis,Gênesis,Gn
+2,Exodus,Êxodo,Êx
+3,Leviticus,Levítico,Lv
+4,Numbers,Números,Nm
+5,Deuteronomy,Deuteronômio,Dt
+6,Joshua,Josué,Js
+7,Judges,Juízes,Jz
+8,Ruth,Rute,Rt
+9,I Samuel,1 Samuel,1Sm
+10,II Samuel,2 Samuel,2Sm
+11,I Kings,1 Reis,1Rs
+12,II Kings,2 Reis,2Rs
+13,I Chronicles,1 Crônicas,1Cr
+14,II Chronicles,2 Crônicas,2Cr
+15,Ezra,Esdras,Ed
+16,Nehemiah,Neemias,Ne
+17,Esther,Ester,Et
+18,Job,Jó,Jó
+19,Psalms,Salmos,Sl
+20,Proverbs,Provérbios,Pv
+21,Ecclesiastes,Eclesiastes,Ec
+22,Song of Solomon,Cantares de Salomão,Ct
+23,Isaiah,Isaías,Is
+24,Jeremiah,Jeremias,Jr
+25,Lamentations,Lamentações,Lm
+26,Ezekiel,Ezequiel,Ez
+27,Daniel,Daniel,Dn
+28,Hosea,Oséias,Os
+29,Joel,Joel,Jl
+30,Amos,Amós,Am
+31,Obadiah,Obadias,Ob
+32,Jonah,Jonas,Jn
+33,Micah,Miquéias,Mq
+34,Nahum,Naum,Na
+35,Habakkuk,Habacuque,Hc
+36,Zephaniah,Sofonias,Sf
+37,Haggai,Ageu,Ag
+38,Zechariah,Zacarias,Zc
+39,Malachi,Malaquias,Ml
+40,Matthew,Mateus,Mt
+41,Mark,Marcos,Mc
+42,Luke,Lucas,Lc
+43,John,João,Jo
+44,Acts,Atos dos Apóstolos,At
+45,Romans,Romanos,Rm
+46,I Corinthians,1 Coríntios,1Co
+47,II Corinthians,2 Coríntios,2Co
+48,Galatians,Gálatas,Gl
+49,Ephesians,Efésios,Ef
+50,Philippians,Filipenses,Fp
+51,Colossians,Colossenses,Cl
+52,I Thessalonians,1 Tessalonicenses,1Ts
+53,II Thessalonians,2 Tessalonicenses,2Ts
+54,I Timothy,1 Timóteo,1Tm
+55,II Timothy,2 Timóteo,2Tm
+56,Titus,Tito,Tt
+57,Philemon,Filemom,Fm
+58,Hebrews,Hebreus,Hb
+59,James,Tiago,Tg
+60,I Peter,1 Pedro,1Pe
+61,II Peter,2 Pedro,2Pe
+62,I John,1 João,1Jo
+63,II John,2 João,2Jo
+64,III John,3 João,3Jo
+65,Jude,Judas,Jd
+66,Revelation of John,Apocalipse,Ap

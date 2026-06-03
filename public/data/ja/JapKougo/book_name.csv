@@ -1,0 +1,67 @@
+_id,book_id,name,acronym_name
+1,Genesis,創世記,創
+2,Exodus,出エジプト記,出
+3,Leviticus,レビ記,レビ
+4,Numbers,民数記,民
+5,Deuteronomy,申命記,申
+6,Joshua,ヨシュア記,ヨシュ
+7,Judges,士師記,士
+8,Ruth,ルツ記,ルツ
+9,I Samuel,サムエル記上,1サム
+10,II Samuel,サムエル記下,2サム
+11,I Kings,列王記上,1列王
+12,II Kings,列王記下,2列王
+13,I Chronicles,歴代誌上,1歴代
+14,II Chronicles,歴代誌下,2歴代
+15,Ezra,エズラ記,エズ
+16,Nehemiah,ネヘミヤ記,ネヘ
+17,Esther,エステル記,エス
+18,Job,ヨブ記,ヨブ
+19,Psalms,詩篇,詩
+20,Proverbs,箴言,箴
+21,Ecclesiastes,伝道の書,伝
+22,Song of Solomon,雅歌,雅
+23,Isaiah,イザヤ書,イザ
+24,Jeremiah,エレミヤ書,エレ
+25,Lamentations,哀歌,哀
+26,Ezekiel,エゼキエル書,エゼ
+27,Daniel,ダニエル書,ダニ
+28,Hosea,ホセア書,ホセ
+29,Joel,ヨエル書,ヨエ
+30,Amos,アモス書,アモ
+31,Obadiah,オバデヤ書,オバ
+32,Jonah,ヨナ書,ヨナ
+33,Micah,ミカ書,ミカ
+34,Nahum,ナホム書,ナホ
+35,Habakkuk,ハバクク書,ハバ
+36,Zephaniah,ゼファニヤ書,ゼパ
+37,Haggai,ハガイ書,ハガ
+38,Zechariah,ゼカリヤ書,ゼカ
+39,Malachi,マラキ書,マラ
+40,Matthew,マタイによる福音書,マタ
+41,Mark,マルコによる福音書,マル
+42,Luke,ルカによる福音書,ルカ
+43,John,ヨハネによる福音書,ヨハ
+44,Acts,使徒言行録,使徒
+45,Romans,ローマの信徒への手紙,ロマ
+46,I Corinthians,コリントの信徒への手紙一,1コリ
+47,II Corinthians,コリントの信徒への手紙二,2コリ
+48,Galatians,ガラテヤの信徒への手紙,ガラ
+49,Ephesians,エフェソの信徒への手紙,エフェ
+50,Philippians,フィリピの信徒への手紙,ピリ
+51,Colossians,コロサイの信徒への手紙,コロ
+52,I Thessalonians,テサロニケの信徒への手紙一,1テサ
+53,II Thessalonians,テサロニケの信徒への手紙二,2テサ
+54,I Timothy,テモテへの手紙一,1テモ
+55,II Timothy,テモテへの手紙二,2テモ
+56,Titus,テトスへの手紙,テト
+57,Philemon,フィレモンへの手紙,フィレ
+58,Hebrews,ヘブライ人への手紙,ヘブ
+59,James,ヤコブの手紙,ヤコ
+60,I Peter,ペトロの手紙一,1ペト
+61,II Peter,ペトロの手紙二,2ペト
+62,I John,ヨハネの手紙一,1ヨハ
+63,II John,ヨハネの手紙二,2ヨハ
+64,III John,ヨハネの手紙三,3ヨハ
+65,Jude,ユダの手紙,ユダ
+66,Revelation of John,ヨハネの黙示録,黙

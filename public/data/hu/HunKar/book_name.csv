@@ -1,0 +1,67 @@
+_id,book_id,name,acronym_name
+1,Genesis,Teremtés könyve,Ter
+2,Exodus,Kihúzás könyve,Kih
+3,Leviticus,Lévíták könyve,Lév
+4,Numbers,Sámlálás könyve,Sám
+5,Deuteronomy,Második törvény könyve,Dt
+6,Joshua,Józsua könyve,Józs
+7,Judges,Bírók könyve,Bír
+8,Ruth,Rút könyve,Rút
+9,I Samuel,1. Sámuel könyve,1 Sám
+10,II Samuel,2. Sámuel könyve,2 Sám
+11,I Kings,1. Királyok könyve,1 Kir
+12,II Kings,2. Királyok könyve,2 Kir
+13,I Chronicles,1. Krónikák könyve,1 Krón
+14,II Chronicles,2. Krónikák könyve,2 Krón
+15,Ezra,Esdrás könyve,Esd
+16,Nehemiah,Nehemiás könyve,Neh
+17,Esther,Eszter könyve,Esz
+18,Job,Jób könyve,Jób
+19,Psalms,Zsoltárok könyve,Zsolt
+20,Proverbs,Üdvözettelmezek könyve,Üdv
+21,Ecclesiastes,Prekéd könyve,Prk
+22,Song of Solomon,Suleimán énekeskönyve,Sol
+23,Isaiah,Ésaiás könyve,És
+24,Jeremiah,Jeremiás könyve,Jer
+25,Lamentations,Gyászénekek könyve,Gyász
+26,Ezekiel,Ézékiel könyve,Éz
+27,Daniel,Dániel könyve,Dán
+28,Hosea,Ózéás könyve,Óz
+29,Joel,Jóel könyve,Jóel
+30,Amos,Ámós könyve,Ám
+31,Obadiah,Ábdiás könyve,Ábd
+32,Jonah,Jónás könyve,Jón
+33,Micah,Míka könyve,Mí
+34,Nahum,Nahum könyve,Nah
+35,Habakkuk,Habakuk könyve,Hab
+36,Zephaniah,Sófoniás könyve,Sóf
+37,Haggai,Aggéus könyve,Agg
+38,Zechariah,Zsachariás könyve,Zsach
+39,Malachi,Maláhiás könyve,Mal
+40,Matthew,Máté könyve,Mát
+41,Mark,Márk könyve,Márk
+42,Luke,Luka könyve,Luk
+43,John,János könyve,Ján
+44,Acts,Apostolok cselekedetei,Ap
+45,Romans,Rómaiakhoz írt levél,Róm
+46,I Corinthians,1. Korinthiánokhoz írt levél,1 Kor
+47,II Corinthians,2. Korinthiánokhoz írt levél,2 Kor
+48,Galatians,Galátokhoz írt levél,Gal
+49,Ephesians,Efezásokhoz írt levél,Efez
+50,Philippians,Filipénekké hoz írt levél,Filip
+51,Colossians,Kolosszekhez írt levél,Kol
+52,I Thessalonians,1. Thessalonikaiakhoz írt levél,1 Thess
+53,II Thessalonians,2. Thessalonikaiakhoz írt levél,2 Thess
+54,I Timothy,1. Timótheushoz írt levél,1 Tim
+55,II Timothy,2. Timótheushoz írt levél,2 Tim
+56,Titus,Titushoz írt levél,Tit
+57,Philemon,Filemonhoz írt levél,Fil
+58,Hebrews,Héberekhez írt levél,Héber
+59,James,Jakabhoz írt levél,Jak
+60,I Peter,1. Péterhez írt levél,1 Pét
+61,II Peter,2. Péterhez írt levél,2 Pét
+62,I John,1. Jánoshoz írt levél,1 Ján
+63,II John,2. Jánoshoz írt levél,2 Ján
+64,III John,3. Jánoshoz írt levél,3 Ján
+65,Jude,Judit könyve,Jud
+66,Revelation of John,János apokaliptikája,Apok

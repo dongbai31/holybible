@@ -1,0 +1,47 @@
+# Dependencies
+node_modules
+
+# Build output
+dist
+target
+.wrangler
+
+# IDE
+.idea
+.vscode
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+.dev.vars
+
+# Logs
+*.log
+npm-debug.log*
+
+# Runtime
+pids
+*.pid
+*.seed
+
+# Coverage
+coverage
+.nyc_output
+
+# IndexNow key verification (deployed via Cloudflare Pages, not in repo)
+public/web/*.txt
+
+# Misc
+*.tgz
+.eslintcache
+
+# Bible data not included in this repo (not suitable for public distribution)
+# See README > Data Sources for details
+public/data/zh/ChiRcVs
+public/data/zh-hant/ChiRcV

@@ -1,0 +1,67 @@
+_id,book_id,name,acronym_name
+1,Genesis,1. Mosebog,1 Mos
+2,Exodus,2. Mosebog,2 Mos
+3,Leviticus,3. Mosebog,3 Mos
+4,Numbers,4. Mosebog,4 Mos
+5,Deuteronomy,5. Mosebog,5 Mos
+6,Joshua,Josvabogen,Jos
+7,Judges,Dommerbogen,Dom
+8,Ruth,Ruths Bog,Ruth
+9,I Samuel,1. Samuelsbog,1 Sam
+10,II Samuel,2. Samuelsbog,2 Sam
+11,I Kings,1. Kongebog,1 Kong
+12,II Kings,2. Kongebog,2 Kong
+13,I Chronicles,1. Krønikebog,1 Krøn
+14,II Chronicles,2. Krønikebog,2 Krøn
+15,Ezra,Ezras Bog,Ezra
+16,Nehemiah,Nehemias' Bog,Neh
+17,Esther,Esthers Bog,Est
+18,Job,Jobs Bog,Job
+19,Psalms,Salmebogen,Slm
+20,Proverbs,Ordsprogenes Bog,Ordsp
+21,Ecclesiastes,Prædikerens Bog,Præd
+22,Song of Solomon,Højsangen,Høj
+23,Isaiah,Esajas' Bog,Es
+24,Jeremiah,Jeremias' Bog,Jer
+25,Lamentations,Klagesangene,Klages
+26,Ezekiel,Ezekiels Bog,Ez
+27,Daniel,Daniels Bog,Dan
+28,Hosea,Hoseas' Bog,Hos
+29,Joel,Joels Bog,Joel
+30,Amos,Amos' Bog,Amos
+31,Obadiah,Obadias' Bog,Ob
+32,Jonah,Jonas' Bog,Jon
+33,Micah,Mikas Bog,Mik
+34,Nahum,Nahums Bog,Nah
+35,Habakkuk,Habakkuk's Bog,Hab
+36,Zephaniah,Zefanias' Bog,Zef
+37,Haggai,Haggaj's Bog,Hagg
+38,Zechariah,Zakarias' Bog,Zak
+39,Malachi,Malakias' Bog,Mal
+40,Matthew,Matthæusevangeliet,Matt
+41,Mark,Markusevangeliet,Mark
+42,Luke,Lukasevangeliet,Luk
+43,John,Johannesevangeliet,Joh
+44,Acts,Apostlenes Gerninger,ApG
+45,Romans,Paulus' Brev til Romerne,Rom
+46,I Corinthians,Paulus' 1. Brev til Korintherne,1 Kor
+47,II Corinthians,Paulus' 2. Brev til Korintherne,2 Kor
+48,Galatians,Paulus' Brev til Galaterne,Gal
+49,Ephesians,Paulus' Brev til Efeserne,Ef
+50,Philippians,Paulus' Brev til Filipperne,Fil
+51,Colossians,Paulus' Brev til Kolossenserne,Kol
+52,I Thessalonians,Paulus' 1. Brev til Thessalonikerne,1 Thess
+53,II Thessalonians,Paulus' 2. Brev til Thessalonikerne,2 Thess
+54,I Timothy,Paulus' 1. Brev til Timotheus,1 Tim
+55,II Timothy,Paulus' 2. Brev til Timotheus,2 Tim
+56,Titus,Paulus' Brev til Titus,Tit
+57,Philemon,Paulus' Brev til Filemon,Filem
+58,Hebrews,Brevet til Hebræerne,Hebr
+59,James,Jakobs Brev,Jak
+60,I Peter,1. Peters Brev,1 Pet
+61,II Peter,2. Peters Brev,2 Pet
+62,I John,1. Johannes' Brev,1 Joh
+63,II John,2. Johannes' Brev,2 Joh
+64,III John,3. Johannes' Brev,3 Joh
+65,Jude,Judas' Brev,Judas
+66,Revelation of John,Johannes' Åbenbaring,Åb

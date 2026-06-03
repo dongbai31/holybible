@@ -1,0 +1,67 @@
+_id,book_id,name,acronym_name
+1,Genesis,Sáng Thế Ký,Stk
+2,Exodus,Xuất Ê-díp-tô Ký,Xdk
+3,Leviticus,Lê-vi Ký,Lvk
+4,Numbers,Dân Số Ký,Dsk
+5,Deuteronomy,Phục Truyền Luật Lệ Ký,Ptl
+6,Joshua,Giô-suê,Gs
+7,Judges,Các Quan Xét,Qx
+8,Ruth,Ru-tơ,Rt
+9,I Samuel,1 Sa-mu-ên,1Sm
+10,II Samuel,2 Sa-mu-ên,2Sm
+11,I Kings,1 Vua,1Vu
+12,II Kings,2 Vua,2Vu
+13,I Chronicles,1 Sử Ký,1Sk
+14,II Chronicles,2 Sử Ký,2Sk
+15,Ezra,Ê-xra,Ezr
+16,Nehemiah,Nê-hê-mi,Nhm
+17,Esther,Ê-xtê,Est
+18,Job,Gióp,Gióp
+19,Psalms,Thi Thiên,Tt
+20,Proverbs,Châm Ngôn,Cn
+21,Ecclesiastes,Truyền Giảng,Tg
+22,Song of Solomon,Ca Vịnh,Cv
+23,Isaiah,Ê-sai,Es
+24,Jeremiah,Giê-rê-mi,Jr
+25,Lamentations,Ca Thán,Ct
+26,Ezekiel,Ê-xê-chi-ên,Ez
+27,Daniel,Đa-ni-ên,Dn
+28,Hosea,Ô-sê,Ôs
+29,Joel,Giô-ên,Gôn
+30,Amos,A-mốt,Am
+31,Obadiah,Ô-bát,Ob
+32,Jonah,Giô-na,Jon
+33,Micah,Mi-chê,Mi
+34,Nahum,Na-hum,Nah
+35,Habakkuk,Ha-ba-cúc,Hab
+36,Zephaniah,Sô-phô-ni,Sef
+37,Haggai,Ha-gai,Hag
+38,Zechariah,Xa-cha-ri,Xac
+39,Malachi,Ma-la-chi,Mal
+40,Matthew,Ma-thi-ơ,Mt
+41,Mark,Mác,Mc
+42,Luke,Lu-ca,Lc
+43,John,Giăng,Ga
+44,Acts,Công Vụ Các Sứ Đồ,Cv
+45,Romans,Rô-ma,Rm
+46,I Corinthians,1 Cô-rinh-tô,1Cr
+47,II Corinthians,2 Cô-rinh-tô,2Cr
+48,Galatians,Ga-la-ti,Gl
+49,Ephesians,Ê-phê-sô,Ep
+50,Philippians,Phi-líp,Pl
+51,Colossians,Cô-lô-se,Cl
+52,I Thessalonians,1 Tê-sa-lô-ni-ca,1Ts
+53,II Thessalonians,2 Tê-sa-lô-ni-ca,2Ts
+54,I Timothy,1 Ti-mô-thê,1Tm
+55,II Timothy,2 Ti-mô-thê,2Tm
+56,Titus,Ti-tô,Tt
+57,Philemon,Phi-lê-môn,Fm
+58,Hebrews,Hê-bơ-rơ,Heb
+59,James,Gia-cơ,Gk
+60,I Peter,1 Phi-e-rơ,1Pe
+61,II Peter,2 Phi-e-rơ,2Pe
+62,I John,1 Giăng,1Jo
+63,II John,2 Giăng,2Jo
+64,III John,3 Giăng,3Jo
+65,Jude,Giu-đa,Jud
+66,Revelation of John,Khải Huyền,Kh

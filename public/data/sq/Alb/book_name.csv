@@ -1,0 +1,67 @@
+_id,book_id,name,acronym_name
+1,Genesis,Zanafilla,Zan
+2,Exodus,Eksodi,Eks
+3,Leviticus,Levitiku,Lev
+4,Numbers,Numrat,Num
+5,Deuteronomy,Ligji i Përtërirë,LigP
+6,Joshua,Jozueu,Joz
+7,Judges,Gjyqtarët,Gjy
+8,Ruth,Ruthi,Rut
+9,I Samuel,1 Samuelit,1 Sam
+10,II Samuel,2 Samuelit,2 Sam
+11,I Kings,1 Mbretërve,1 Mb
+12,II Kings,2 Mbretërve,2 Mb
+13,I Chronicles,1 Kronikave,1 Kro
+14,II Chronicles,2 Kronikave,2 Kro
+15,Ezra,Esdra,Esd
+16,Nehemiah,Nehemia,Neh
+17,Esther,Estera,Est
+18,Job,Jobi,Job
+19,Psalms,Psalmet,Psa
+20,Proverbs,Fjalët e Urtë,Fjal
+21,Ecclesiastes,Predikuesi,Pre
+22,Song of Solomon,Kënga e Këngëve,Këng
+23,Isaiah,Isaia,Isa
+24,Jeremiah,Jeremia,Jer
+25,Lamentations,Vajtimet,Vaj
+26,Ezekiel,Ezekieli,Eze
+27,Daniel,Danieli,Dan
+28,Hosea,Hosea,Hos
+29,Joel,Joel,Joe
+30,Amos,Amosi,Amo
+31,Obadiah,Obadia,Oba
+32,Jonah,Jona,Jon
+33,Micah,Mika,Mik
+34,Nahum,Nahumi,Nah
+35,Habakkuk,Habakuku,Hab
+36,Zephaniah,Sofonia,Sof
+37,Haggai,Haggai,Hag
+38,Zechariah,Sakaria,Sak
+39,Malachi,Malakia,Mal
+40,Matthew,Ungjilli Sipas Mateut,Mat
+41,Mark,Ungjilli Sipas Markut,Mar
+42,Luke,Ungjilli Sipas Lukës,Luk
+43,John,Ungjilli Sipas Gjonit,Gjo
+44,Acts,Veprat e Apostujve,Vep
+45,Romans,Letra drejtuar Romakëve,Rom
+46,I Corinthians,1 Korintasve,1 Kor
+47,II Corinthians,2 Korintasve,2 Kor
+48,Galatians,Letra drejtuar Galatasve,Gal
+49,Ephesians,Letra drejtuar Efesianëve,Ef
+50,Philippians,Letra drejtuar Filipianëve,Fil
+51,Colossians,Letra drejtuar Kolosianëve,Kol
+52,I Thessalonians,1 Thesalonikasve,1 The
+53,II Thessalonians,2 Thesalonikasve,2 The
+54,I Timothy,1 Timoteut,1 Tim
+55,II Timothy,2 Timoteut,2 Tim
+56,Titus,Letra drejtuar Titit,Tit
+57,Philemon,Letra drejtuar Filemonit,Fil
+58,Hebrews,Letra drejtuar Hebrenjve,Heb
+59,James,Letra e Jakobit,Jak
+60,I Peter,1 Pjetrit,1 Pje
+61,II Peter,2 Pjetrit,2 Pje
+62,I John,1 Gjonit,1 Gjo
+63,II John,2 Gjonit,2 Gjo
+64,III John,3 Gjonit,3 Gjo
+65,Jude,Letra e Judas,Jud
+66,Revelation of John,Zbulesa,Zb

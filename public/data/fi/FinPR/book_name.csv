@@ -1,0 +1,67 @@
+_id,book_id,name,acronym_name
+1,Genesis,1. Mooses kirja - Ensimmäinen Mooseksen kirja,1. Mos.
+2,Exodus,2. Mooses kirja - Toinen Mooseksen kirja,2. Mos.
+3,Leviticus,3. Mooses kirja - Kolmas Mooseksen kirja,3. Mos.
+4,Numbers,4. Mooses kirja - Neljäs Mooseksen kirja,4. Mos.
+5,Deuteronomy,5. Mooses kirja - Viides Mooseksen kirja,5. Mos.
+6,Joshua,Josuan kirja,Jos.
+7,Judges,Tuomareiden kirja,Tuom.
+8,Ruth,Ruudin kirja,Ruud.
+9,I Samuel,1. Samuelin kirja - Ensimmäinen Samuelin kirja,1. Sam.
+10,II Samuel,2. Samuelin kirja - Toinen Samuelin kirja,2. Sam.
+11,I Kings,1. Kuninkaiden kirja - Ensimmäinen Kuninkaiden kirja,1. Kd.
+12,II Kings,2. Kuninkaiden kirja - Toinen Kuninkaiden kirja,2. Kd.
+13,I Chronicles,1. Kronekirja - Ensimmäinen Kronekirja,1. Kr.
+14,II Chronicles,2. Kronekirja - Toinen Kronekirja,2. Kr.
+15,Ezra,Esran kirja,Esr.
+16,Nehemiah,Nehemian kirja,Neh.
+17,Esther,Estherin kirja,Est.
+18,Job,Jobin kirja,Job
+19,Psalms,Psalmeja - Psalmien kirja,Ps.
+20,Proverbs,Sanojenkirja - Sanojen kirja,San.
+21,Ecclesiastes,Viestittäjän kirja - Ekklesiastes,Viest.
+22,Song of Solomon,Sointuinen laulu - Laulujen laulu,Soin.
+23,Isaiah,Isaian kirja,Is.
+24,Jeremiah,Jeremian kirja,Jer.
+25,Lamentations,Jeremian surulauseet - Lamentaatiot,Sur.
+26,Ezekiel,Ezeekielin kirja,Eze.
+27,Daniel,Danielin kirja,Dan.
+28,Hosea,Hosean kirja,Hos.
+29,Joel,Joelin kirja,Joel
+30,Amos,Amosin kirja,Amos
+31,Obadiah,Obadjan kirja,Obad.
+32,Jonah,Jonan kirja,Jon.
+33,Micah,Mikaen kirja,Mik.
+34,Nahum,Nahumin kirja,Nah.
+35,Habakkuk,Habakkukin kirja,Hab.
+36,Zephaniah,Sefanjahn kirja,Sef.
+37,Haggai,Haggain kirja,Hag.
+38,Zechariah,Sakariaen kirja,Sak.
+39,Malachi,Malakian kirja,Mal.
+40,Matthew,Matteuksen evangeliumi,Matt.
+41,Mark,Markuksen evangeliumi,Mark.
+42,Luke,Luukan evangeliumi,Luk.
+43,John,Johannen evangeliumi,Joh.
+44,Acts,Apostolien teot,Apost.
+45,Romans,Roomalaisten kirja,Rom.
+46,I Corinthians,1. Korinttilaisten kirja - Ensimmäinen Korinttilaisten kirja,1. Kor.
+47,II Corinthians,2. Korinttilaisten kirja - Toinen Korinttilaisten kirja,2. Kor.
+48,Galatians,Galatalaisille kirja - Galatian kirja,Gal.
+49,Ephesians,Efesalaisille kirja - Efesoksen kirja,Efe.
+50,Philippians,Filipialaisille kirja - Filippuksen kirja,Fil.
+51,Colossians,Kolossalaisille kirja - Kolossoksen kirja,Kol.
+52,I Thessalonians,1. Tessalonikkalaisille kirja - Ensimmäinen Tessalonikkalaisille kirja,1. Tess.
+53,II Thessalonians,2. Tessalonikkalaisille kirja - Toinen Tessalonikkalaisille kirja,2. Tess.
+54,I Timothy,1. Timoteuksen kirja - Ensimmäinen Timoteuksen kirja,1. Tim.
+55,II Timothy,2. Timoteuksen kirja - Toinen Timoteuksen kirja,2. Tim.
+56,Titus,Titon kirja,Tit.
+57,Philemon,Filemonin kirja,Filem.
+58,Hebrews,Hehbranalaisille kirja - Heprealaisille kirja,Hebr.
+59,James,Jaakobuksen kirja,Jaak.
+60,I Peter,1. Pietarin kirja - Ensimmäinen Pietarin kirja,1. Pet.
+61,II Peter,2. Pietarin kirja - Toinen Pietarin kirja,2. Pet.
+62,I John,1. Johannen kirja - Ensimmäinen Johannen kirja,1. Joh.
+63,II John,2. Johannen kirja - Toinen Johannen kirja,2. Joh.
+64,III John,3. Johannen kirja - Kolmas Johannen kirja,3. Joh.
+65,Jude,Judanin kirja,Jud.
+66,Revelation of John,Johannen ilmoitus - Ilmoituksen kirja,Ilm.

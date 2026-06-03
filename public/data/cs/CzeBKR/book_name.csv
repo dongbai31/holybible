@@ -1,0 +1,67 @@
+_id,book_id,name,acronym_name
+1,Genesis,Genesis,Gn
+2,Exodus,Exodus,Ex
+3,Leviticus,Leviticus,Lv
+4,Numbers,Numeri,Nu
+5,Deuteronomy,Deuteronomium,Dt
+6,Joshua,Jozue,Joz
+7,Judges,Soudců,Sd
+8,Ruth,Rút,Rt
+9,I Samuel,1. Samuelova,1 S
+10,II Samuel,2. Samuelova,2 S
+11,I Kings,1. Královská,1 Kr
+12,II Kings,2. Královská,2 Kr
+13,I Chronicles,1. Letopisů,1 Let
+14,II Chronicles,2. Letopisů,2 Let
+15,Ezra,Ezdráš,Ezd
+16,Nehemiah,Nehemjáš,Neh
+17,Esther,Ester,Est
+18,Job,Job,Jb
+19,Psalms,Žalmy,Ž
+20,Proverbs,Přísloví,Př
+21,Ecclesiastes,Kazatel,Kaz
+22,Song of Solomon,Píseň písní,Pís
+23,Isaiah,Izajáš,Iz
+24,Jeremiah,Jeremjáš,Jr
+25,Lamentations,Pláč Jeremjášův,Pl
+26,Ezekiel,Ezechiel,Ez
+27,Daniel,Daniel,Da
+28,Hosea,Ozeáš,Oz
+29,Joel,Joel,Jl
+30,Amos,Amos,Am
+31,Obadiah,Abdiáš,Ab
+32,Jonah,Jonáš,Jon
+33,Micah,Micheáš,Mi
+34,Nahum,Nahum,Na
+35,Habakkuk,Abakuk,Abk
+36,Zephaniah,Sofoniáš,Sof
+37,Haggai,Ageus,Ag
+38,Zechariah,Zacharjáš,Za
+39,Malachi,Malachiáš,Mal
+40,Matthew,Matouš,Mt
+41,Mark,Marek,Mk
+42,Luke,Lukáš,L
+43,John,Jan,J
+44,Acts,Skutky apoštolů,Sk
+45,Romans,Římanům,Ř
+46,I Corinthians,1. Korintským,1 K
+47,II Corinthians,2. Korintským,2 K
+48,Galatians,Galatským,Ga
+49,Ephesians,Efezským,Ef
+50,Philippians,Filipským,Fp
+51,Colossians,Koloským,Ko
+52,I Thessalonians,1. Tesalonickým,1 Te
+53,II Thessalonians,2. Tesalonickým,2 Te
+54,I Timothy,1. Timoteus,1 Tm
+55,II Timothy,2. Timoteus,2 Tm
+56,Titus,Titus,Tt
+57,Philemon,Filemonovi,Fm
+58,Hebrews,Židům,Žd
+59,James,Jakub,Jk
+60,I Peter,1. Petrův,1 P
+61,II Peter,2. Petrův,2 P
+62,I John,1. Janův,1 J
+63,II John,2. Janův,2 J
+64,III John,3. Janův,3 J
+65,Jude,Juda,Ju
+66,Revelation of John,Zjevení Janovo,Zj

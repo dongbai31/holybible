@@ -1,0 +1,67 @@
+_id,book_id,name,acronym_name
+1,Genesis,1. Mosebok,1Mos
+2,Exodus,2. Mosebok,2Mos
+3,Leviticus,3. Mosebok,3Mos
+4,Numbers,4. Mosebok,4Mos
+5,Deuteronomy,5. Mosebok,5Mos
+6,Joshua,Josva,Jos
+7,Judges,Dommernes bok,Dom
+8,Ruth,Ruts bok,Rut
+9,I Samuel,1. Samuelsbok,1Sam
+10,II Samuel,2. Samuelsbok,2Sam
+11,I Kings,1. Kongebok,1Kong
+12,II Kings,2. Kongebok,2Kong
+13,I Chronicles,1. Krønikebok,1Krøn
+14,II Chronicles,2. Krønikebok,2Krøn
+15,Ezra,Esra,Esra
+16,Nehemiah,Nehemja,Neh
+17,Esther,Ester,Est
+18,Job,Jobs bok,Job
+19,Psalms,Salmenes bok,Sal
+20,Proverbs,Ordspråkene,Ordsp
+21,Ecclesiastes,Forkynneren,Fork
+22,Song of Solomon,Høysangen,Høys
+23,Isaiah,Jesaja,Jes
+24,Jeremiah,Jeremia,Jer
+25,Lamentations,Klagesangene,Klag
+26,Ezekiel,Esekiel,Esek
+27,Daniel,Daniel,Dan
+28,Hosea,Hosea,Hos
+29,Joel,Joel,Joel
+30,Amos,Amos,Amos
+31,Obadiah,Obadja,Obad
+32,Jonah,Jona,Jona
+33,Micah,Mika,Mika
+34,Nahum,Nahum,Nah
+35,Habakkuk,Habakkuk,Hab
+36,Zephaniah,Sefanja,Sef
+37,Haggai,Haggai,Hag
+38,Zechariah,Sakarja,Sak
+39,Malachi,Malaki,Mal
+40,Matthew,Matteus,Matt
+41,Mark,Markus,Mark
+42,Luke,Lukas,Luk
+43,John,Johannes,Joh
+44,Acts,Apostlenes gjerninger,Apg
+45,Romans,Romerne,Rom
+46,I Corinthians,1. Korinterbrev,1Kor
+47,II Corinthians,2. Korinterbrev,2Kor
+48,Galatians,Galaterne,Gal
+49,Ephesians,Efeserne,Ef
+50,Philippians,Filipperne,Fil
+51,Colossians,Kolosserne,Kol
+52,I Thessalonians,1. Tessalonikerbrev,1Tess
+53,II Thessalonians,2. Tessalonikerbrev,2Tess
+54,I Timothy,1. Timoteusbrev,1Tim
+55,II Timothy,2. Timoteusbrev,2Tim
+56,Titus,Titusbrevet,Tit
+57,Philemon,Filemonbrevet,Filem
+58,Hebrews,Hebreerne,Hebr
+59,James,Jakobs brev,Jak
+60,I Peter,1. Peters brev,1Pet
+61,II Peter,2. Peters brev,2Pet
+62,I John,1. Johannesbrev,1Joh
+63,II John,2. Johannesbrev,2Joh
+64,III John,3. Johannesbrev,3Joh
+65,Jude,Judas brev,Jud
+66,Revelation of John,Johannes’ åpenbaring,Åp

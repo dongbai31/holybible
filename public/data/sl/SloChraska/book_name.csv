@@ -1,0 +1,67 @@
+_id,book_id,name,acronym_name
+1,Genesis,1 Mojzesova knjiga,1 Mz
+2,Exodus,2 Mojzesova knjiga,2 Mz
+3,Leviticus,3 Mojzesova knjiga,3 Mz
+4,Numbers,4 Mojzesova knjiga,4 Mz
+5,Deuteronomy,5 Mojzesova knjiga,5 Mz
+6,Joshua,Jozue,Joz
+7,Judges,Sodniki,Sod
+8,Ruth,Ruta,Rut
+9,I Samuel,1 Samuelova knjiga,1 Sam
+10,II Samuel,2 Samuelova knjiga,2 Sam
+11,I Kings,1 Kraljev knjiga,1 Kr
+12,II Kings,2 Kraljev knjiga,2 Kr
+13,I Chronicles,1 Kroniška knjiga,1 Krn
+14,II Chronicles,2 Kroniška knjiga,2 Krn
+15,Ezra,Ezra,Ezr
+16,Nehemiah,Nehemija,Neh
+17,Esther,Ester,Est
+18,Job,Job,Job
+19,Psalms,Psalmi,Ps
+20,Proverbs,Pregovori,Preg
+21,Ecclesiastes,Pridigar,Prid
+22,Song of Solomon,Visoka pesem,VisP
+23,Isaiah,Izaija,Iz
+24,Jeremiah,Jeremija,Jer
+25,Lamentations,Žalostinke,Žal
+26,Ezekiel,Ezekiel,Eze
+27,Daniel,Daniel,Dan
+28,Hosea,Ozej,Oz
+29,Joel,Joel,Joel
+30,Amos,Amos,Amos
+31,Obadiah,Abadija,Ab
+32,Jonah,Jona,Jona
+33,Micah,Mihej,Mi
+34,Nahum,Nahum,Nah
+35,Habakkuk,Habakuk,Hab
+36,Zephaniah,Sefanija,Sef
+37,Haggai,Hagej,Hag
+38,Zechariah,Zaharija,Zah
+39,Malachi,Malahija,Mal
+40,Matthew,Matevž,Matev
+41,Mark,Marko,Mark
+42,Luke,Luka,Luka
+43,John,Janez,Janez
+44,Acts,Apostolska dela,Apd
+45,Romans,Rimljanom,Rim
+46,I Corinthians,1 Korintčanom,1 Kor
+47,II Corinthians,2 Korintčanom,2 Kor
+48,Galatians,Galačanom,Gal
+49,Ephesians,Efežanom,Ef
+50,Philippians,Filipljanom,Fil
+51,Colossians,Kolosanom,Kol
+52,I Thessalonians,1 Tesaloničanom,1 Tes
+53,II Thessalonians,2 Tesaloničanom,2 Tes
+54,I Timothy,1 Timoteju,1 Tim
+55,II Timothy,2 Timoteju,2 Tim
+56,Titus,Titu,Tit
+57,Philemon,Filemonu,Flm
+58,Hebrews,Hebrejcem,Heb
+59,James,Jakobu,Jak
+60,I Peter,1 Petrusovo pismo,1 Pet
+61,II Peter,2 Petrusovo pismo,2 Pet
+62,I John,1 Janezovo pismo,1 Janez
+63,II John,2 Janezovo pismo,2 Janez
+64,III John,3 Janezovo pismo,3 Janez
+65,Jude,Judovo pismo,Jud
+66,Revelation of John,Razodetje,Raz

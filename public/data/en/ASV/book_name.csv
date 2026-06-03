@@ -1,0 +1,67 @@
+_id,book_id,name,acronym_name
+1,Genesis,Genesis,Gen.
+2,Exodus,Exodus,Exod.
+3,Leviticus,Leviticus,Lev.
+4,Numbers,Numbers,Num.
+5,Deuteronomy,Deuteronomy,Deut.
+6,Joshua,Joshua,Josh.
+7,Judges,Judges,Judg.
+8,Ruth,Ruth,Ruth
+9,I Samuel,1 Samuel,1 Sam.
+10,II Samuel,2 Samuel,2 Sam.
+11,I Kings,1 Kings,1 Kgs.
+12,II Kings,2 Kings,2 Kgs.
+13,I Chronicles,1 Chronicles,1 Chr.
+14,II Chronicles,2 Chronicles 2 ,2 Chr.
+15,Ezra,Ezra,Ezra
+16,Nehemiah,Nehemiah,Neh.
+17,Esther,Esther,Esth.
+18,Job,Job,Job
+19,Psalms,Psalms,Ps.
+20,Proverbs,Proverbs,Prov.
+21,Ecclesiastes,Ecclesiastes,Eccl.
+22,Song of Solomon,Song of Solomon,Song.
+23,Isaiah,Isaiah,Isa.
+24,Jeremiah,Jeremiah,Jer.
+25,Lamentations,Lamentations,Lam.
+26,Ezekiel,Ezekiel,Ezek.
+27,Daniel,Daniel,Dan.
+28,Hosea,Hosea,Hos.
+29,Joel,Joel,Joel
+30,Amos,Amos,Amos
+31,Obadiah,Obadiah,Obad.
+32,Jonah,Jonah,Jonah
+33,Micah,Micah,Mic.
+34,Nahum,Nahum,Nah.
+35,Habakkuk,Habakkuk,Hab.
+36,Zephaniah,Zephaniah,Zeph.
+37,Haggai,Haggai,Hag.
+38,Zechariah,Zechariah,Zech.
+39,Malachi,Malachi,Mal.
+40,Matthew,Matthew,Matt.
+41,Mark,Mark,Mark
+42,Luke,Luke,Luke
+43,John,John,John
+44,Acts,Acts,Acts
+45,Romans,Romans,Rom.
+46,I Corinthians,1 Corinthians,1 Cor.
+47,II Corinthians,2 Corinthians,2 Cor.
+48,Galatians,Galatians,Gal.
+49,Ephesians,Ephesians,Eph.
+50,Philippians,Philippians,Phil.
+51,Colossians,Colossians,Col.
+52,I Thessalonians,1 Thessalonians,1 Thes.
+53,II Thessalonians,2 Thessalonians,2 Thes.
+54,I Timothy,1 Timothy,1 Tim.
+55,II Timothy,2 Timothy,2 Tim.
+56,Titus,Titus,Titus
+57,Philemon,Philemon,Philem.
+58,Hebrews,Hebrews,Heb.
+59,James,James,James
+60,I Peter,1 Peter,1 Pet.
+61,II Peter,2 Peter,2 Pet.
+62,I John,1 John,1 John
+63,II John,2 John,2 John
+64,III John,3 John,3 John
+65,Jude,Jude,Jude 
+66,Revelation of John,Revelation,Rev.

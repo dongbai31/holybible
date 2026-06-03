@@ -1,0 +1,6 @@
+# Cloudflare Pages Redirect Rules
+# SEO static pages — serve directly, never redirect or SPA-fallback
+/seo/* /seo/:splat 200
+
+# SPA fallback — all other unmatched paths serve the app shell
+/* /index.html 200

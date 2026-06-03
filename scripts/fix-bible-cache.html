@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html><body>
+  <p>清除 IndexedDB 后刷新</p>
+  <script>
+    (async () => {
+      const dbs = await indexedDB.databases();
+      const names = dbs.map(d => d.name).filter(n => n && (n.includes('indx') || n.includes('bible')));
+      names.forEach(n => indexedDB.deleteDatabase(n));
+      document.body.innerHTML = `<p>✅ 已删除 ${names.length} 个旧数据库: ${names.join(', ')}</p>
+        <p><a href="http://localhost:3000">点此返回 Lumina</a></p>`;
+    })();
+  </script>
+</body></html>

@@ -1,0 +1,17 @@
+# SEO static pages — allow indexing, set caching
+/seo/*
+  X-Robots-Tag: index, follow
+  Cache-Control: public, max-age=86400, s-maxage=604800, stale-while-revalidate=86400
+
+# Sitemap
+/sitemap.xml
+  Cache-Control: public, max-age=3600
+  Content-Type: application/xml; charset=utf-8
+
+# Service worker — short cache
+/service-worker.js
+  Cache-Control: public, max-age=3600
+
+# Static assets — immutable with content hash
+/*
+  Access-Control-Allow-Origin: *

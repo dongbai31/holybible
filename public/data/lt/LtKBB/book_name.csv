@@ -1,0 +1,67 @@
+_id,book_id,name,acronym_name
+1,Genesis,Pradžios knyga,Pr
+2,Exodus,Išėjimo knyga,Iš
+3,Leviticus,Kunigų knyga,Kn
+4,Numbers,Skaičių knyga,Sk
+5,Deuteronomy,Pakartoto Įstatymo knyga,Įst
+6,Joshua,Jozuės knyga,Joz
+7,Judges,Teisėjų knyga,Ts
+8,Ruth,Rūtos knyga,Rūt
+9,I Samuel,Pirmoji Samuelio knyga,1 Sam
+10,II Samuel,Antroji Samuelio knyga,2 Sam
+11,I Kings,Pirmoji Karalių knyga,1 Kar
+12,II Kings,Antroji Karalių knyga,2 Kar
+13,I Chronicles,Pirmoji Metraščių knyga,1 Met
+14,II Chronicles,Antroji Metraščių knyga,2 Met
+15,Ezra,Ezros knyga,Ezr
+16,Nehemiah,Nehemijo knyga,Neh
+17,Esther,Esteros knyga,Est
+18,Job,Jobo knyga,Job
+19,Psalms,Psalmynas,Ps
+20,Proverbs,Patarlių knyga,Pat
+21,Ecclesiastes,Mokytojo knyga,Mok
+22,Song of Solomon,Giesmių giesmė,Ggs
+23,Isaiah,Izaijo knyga,Iz
+24,Jeremiah,Jeremijo knyga,Jr
+25,Lamentations,Raudų knyga,Rdn
+26,Ezekiel,Ezechielio knyga,Ez
+27,Daniel,Danieliaus knyga,Dn
+28,Hosea,Ozėjo knyga,Oz
+29,Joel,Joelio knyga,Jl
+30,Amos,Amoso knyga,Am
+31,Obadiah,Abdijo knyga,Abd
+32,Jonah,Jonos knyga,Jon
+33,Micah,Michėjo knyga,Mch
+34,Nahum,Nahumo knyga,Nah
+35,Habakkuk,Habakuko knyga,Hab
+36,Zephaniah,Sofonijo knyga,Sof
+37,Haggai,Agėjo knyga,Ag
+38,Zechariah,Zacharijo knyga,Zac
+39,Malachi,Malachijo knyga,Mal
+40,Matthew,Evangelija pagal Matą,Mt
+41,Mark,Evangelija pagal Morkų,Mk
+42,Luke,Evangelija pagal Luką,Lk
+43,John,Evangelija pagal Joną,Jn
+44,Acts,Apaštalų darbai,Apd
+45,Romans,Laiškas romiečiams,Rom
+46,I Corinthians,Pirmasis laiškas korintiečiams,1 Kor
+47,II Corinthians,Antrasis laiškas korintiečiams,2 Kor
+48,Galatians,Laiškas galatams,Gal
+49,Ephesians,Laiškas efeziečiams,Ef
+50,Philippians,Laiškas filipiečiams,Fil
+51,Colossians,Laiškas kolosiečiams,Kol
+52,I Thessalonians,Pirmasis laiškas tesalonikiečiams,1 Tes
+53,II Thessalonians,Antrasis laiškas tesalonikiečiams,2 Tes
+54,I Timothy,Pirmasis laiškas Timotiejui,1 Tim
+55,II Timothy,Antrasis laiškas Timotiejui,2 Tim
+56,Titus,Laiškas Titui,Tit
+57,Philemon,Laiškas Filemonui,Fm
+58,Hebrews,Laiškas hebrajams,Hbr
+59,James,Jokūbo laiškas,Jok
+60,I Peter,Pirmasis Petro laiškas,1 Pt
+61,II Peter,Antrasis Petro laiškas,2 Pt
+62,I John,Pirmasis Jono laiškas,1 Jn
+63,II John,Antrasis Jono laiškas,2 Jn
+64,III John,Trečiasis Jono laiškas,3 Jn
+65,Jude,Judo laiškas,Jud
+66,Revelation of John,Apreiškimo Jonui,Apr

@@ -1,0 +1,67 @@
+_id,book_id,name,acronym_name
+1,Genesis,1. Mozus grāmata,1Moz
+2,Exodus,2. Mozus grāmata,2Moz
+3,Leviticus,3. Mozus grāmata,3Moz
+4,Numbers,4. Mozus grāmata,4Moz
+5,Deuteronomy,5. Mozus grāmata,5Moz
+6,Joshua,Jozuas grāmata,Joz
+7,Judges,Soģu grāmata,Soģ
+8,Ruth,Rutas grāmata,Rut
+9,I Samuel,1. Samuēla grāmata,1Sam
+10,II Samuel,2. Samuēla grāmata,2Sam
+11,I Kings,1. Ķēniņu grāmata,1Ķēn
+12,II Kings,2. Ķēniņu grāmata,2Ķēn
+13,I Chronicles,1. Laiku grāmata,1Laik
+14,II Chronicles,2. Laiku grāmata,2Laik
+15,Ezra,Ezras grāmata,Ezr
+16,Nehemiah,Nehemijas grāmata,Neh
+17,Esther,Esteres grāmata,Est
+18,Job,Ījaba grāmata,Īj
+19,Psalms,Psalmi,Ps
+20,Proverbs,Salamana pamācības,Salp
+21,Ecclesiastes,Mācītājs (Salamans),Māc
+22,Song of Solomon,Augstā dziesma,Augd
+23,Isaiah,Jesajas grāmata,Jes
+24,Jeremiah,Jeremijas grāmata,Jer
+25,Lamentations,Raudu dziesmas,Raud
+26,Ezekiel,Ecehiēla grāmata,Eceh
+27,Daniel,Daniēla grāmata,Dan
+28,Hosea,Hozejas grāmata,Hoz
+29,Joel,Joēla grāmata,Joēl
+30,Amos,Amosa grāmata,Am
+31,Obadiah,Obadjas grāmata,Ob
+32,Jonah,Jonas grāmata,Jon
+33,Micah,Mihas grāmata,Mih
+34,Nahum,Nahuma grāmata,Nah
+35,Habakkuk,Habakuka grāmata,Hab
+36,Zephaniah,Cefanjas grāmata,Cef
+37,Haggai,Hagaja grāmata,Hag
+38,Zechariah,Caharijas grāmata,Cah
+39,Malachi,Maleahija grāmata,Mal
+40,Matthew,Mateja evaņģēlijs,Mt
+41,Mark,Marka evaņģēlijs,Mk
+42,Luke,Lūkas evaņģēlijs,Lk
+43,John,Jāņa evaņģēlijs,Jņ
+44,Acts,Apustuļu darbi,Apd
+45,Romans,Pāvila vēstule romiešiem,Rom
+46,I Corinthians,1. vēstule korintiešiem,1Kor
+47,II Corinthians,2. vēstule korintiešiem,2Kor
+48,Galatians,Pāvila vēstule galatiešiem,Gal
+49,Ephesians,Pāvila vēstule efeziešiem,Ef
+50,Philippians,Pāvila vēstule filipiešiem,Fil
+51,Colossians,Pāvila vēstule kolosiešiem,Kol
+52,I Thessalonians,1. vēstule tesaloniķiešiem,1Tes
+53,II Thessalonians,2. vēstule tesaloniķiešiem,2Tes
+54,I Timothy,1. vēstule Timotejam,1Tim
+55,II Timothy,2. vēstule Timotejam,2Tim
+56,Titus,Vēstule Titam,Tit
+57,Philemon,Vēstule Filemonam,Film
+58,Hebrews,Vēstule ebrejiem,Ebr
+59,James,Jēkaba vēstule,Jēk
+60,I Peter,1. Pētera vēstule,1Pēt
+61,II Peter,2. Pētera vēstule,2Pēt
+62,I John,1. Jāņa vēstule,1Jņ
+63,II John,2. Jāņa vēstule,2Jņ
+64,III John,3. Jāņa vēstule,3Jņ
+65,Jude,Jūdas vēstule,Jūd
+66,Revelation of John,Atklāsmes grāmata,Atkl

@@ -1,0 +1,67 @@
+_id,book_id,name,acronym_name
+1,Genesis,Księga Rodzaju,Rdz
+2,Exodus,Księga Wyjścia,Wj
+3,Leviticus,Księga Kapłańska,Kpł
+4,Numbers,Księga Liczb,Lb
+5,Deuteronomy,Księga Powtórzonego Prawa,Pwt
+6,Joshua,Księga Jozuego,Joz
+7,Judges,Księga Sędziów,Sdz
+8,Ruth,Księga Rut,Rt
+9,I Samuel,1 Księga Samuela,1Sm
+10,II Samuel,2 Księga Samuela,2Sm
+11,I Kings,1 Księga Królewska,1Krl
+12,II Kings,2 Księga Królewska,2Krl
+13,I Chronicles,1 Księga Kronik,1Krn
+14,II Chronicles,2 Księga Kronik,2Krn
+15,Ezra,Księga Ezdrasza,Ezd
+16,Nehemiah,Księga Nehemiasza,Ne
+17,Esther,Księga Estery,Est
+18,Job,Księga Hioba,Hi
+19,Psalms,Księga Psalmów,Ps
+20,Proverbs,Księga Przysłów,Prz
+21,Ecclesiastes,Księga Koheleta (Eklezjastesa),Koh
+22,Song of Solomon,Pieśń nad Pieśniami,Pnp
+23,Isaiah,Księga Izajasza,Iz
+24,Jeremiah,Księga Jeremiasza,Jr
+25,Lamentations,Lamentacje Jeremiasza,Lm
+26,Ezekiel,Księga Ezechiela,Ez
+27,Daniel,Księga Daniela,Dn
+28,Hosea,Księga Ozeasza,Oz
+29,Joel,Księga Joela,Jl
+30,Amos,Księga Amosa,Am
+31,Obadiah,Księga Abdiasza,Ab
+32,Jonah,Księga Jonasza,Jon
+33,Micah,Księga Micheasza,Mi
+34,Nahum,Księga Nahuma,Na
+35,Habakkuk,Księga Habakuka,Ha
+36,Zephaniah,Księga Sofoniasza,So
+37,Haggai,Księga Aggeusza,Ag
+38,Zechariah,Księga Zachariasza,Za
+39,Malachi,Księga Malachiasza,Ml
+40,Matthew,Ewangelia według Mateusza,Mt
+41,Mark,Ewangelia według Marka,Mk
+42,Luke,Ewangelia według Łukasza,Łk
+43,John,Ewangelia według Jana,J
+44,Acts,Dzieje Apostolskie,Dz
+45,Romans,List do Rzymian,Rz
+46,I Corinthians,1 List do Koryntian,1Kor
+47,II Corinthians,2 List do Koryntian,2Kor
+48,Galatians,List do Galatów,Ga
+49,Ephesians,List do Efezjan,Ef
+50,Philippians,List do Filipian,Flp
+51,Colossians,List do Kolosan,Kol
+52,I Thessalonians,1 List do Tesaloniczan,1Tes
+53,II Thessalonians,2 List do Tesaloniczan,2Tes
+54,I Timothy,1 List do Tymoteusza,1Tm
+55,II Timothy,2 List do Tymoteusza,2Tm
+56,Titus,List do Tytusa,Tt
+57,Philemon,List do Filemona,Flm
+58,Hebrews,List do Hebrajczyków,Hbr
+59,James,List Jakuba,Jk
+60,I Peter,1 List Piotra,1P
+61,II Peter,2 List Piotra,2P
+62,I John,1 List Jana,1J
+63,II John,2 List Jana,2J
+64,III John,3 List Jana,3J
+65,Jude,List Judy,Jud
+66,Revelation of John,Apokalipsa św. Jana,Ap

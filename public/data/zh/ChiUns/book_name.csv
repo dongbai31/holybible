@@ -1,0 +1,67 @@
+_id,book_id,name,acronym_name
+1,Genesis,创世记,创
+2,Exodus,出埃及记,出
+3,Leviticus,利未记,利
+4,Numbers,民数记,民
+5,Deuteronomy,申命记,申
+6,Joshua,约书亚记,书
+7,Judges,士师记,士
+8,Ruth,路得记,得
+9,I Samuel,撒母耳记上,撒上
+10,II Samuel,撒母耳记下,撒下
+11,I Kings,列王记上,王上
+12,II Kings,列王记下,王下
+13,I Chronicles,历代志上,代上
+14,II Chronicles,历代志下,代下
+15,Ezra,以斯拉记,拉
+16,Nehemiah,尼希米记,尼
+17,Esther,以斯帖记,斯
+18,Job,约伯记,伯
+19,Psalms,诗篇,诗
+20,Proverbs,箴言,箴
+21,Ecclesiastes,传道书,传
+22,Song of Solomon,雅歌,歌
+23,Isaiah,以赛亚书,赛
+24,Jeremiah,耶利米书,耶
+25,Lamentations,耶利米哀歌,哀
+26,Ezekiel,以西结书,结
+27,Daniel,但以理书,但
+28,Hosea,何西阿书,何
+29,Joel,约珥书,珥
+30,Amos,阿摩司书,摩
+31,Obadiah,俄巴底亚书,俄
+32,Jonah,约拿书,拿
+33,Micah,弥迦书,弥
+34,Nahum,那鸿书,鸿
+35,Habakkuk,哈巴谷书,哈
+36,Zephaniah,西番雅书,番
+37,Haggai,哈该书,该
+38,Zechariah,撒迦利亚书,亚
+39,Malachi,玛拉基书,玛
+40,Matthew,马太福音,太
+41,Mark,马可福音,可
+42,Luke,路加福音,路
+43,John,约翰福音,约
+44,Acts,使徒行传,徒
+45,Romans,罗马书,罗
+46,I Corinthians,哥林多前书,林前
+47,II Corinthians,哥林多后书,林后
+48,Galatians,加拉太书,加
+49,Ephesians,以弗所书,弗
+50,Philippians,腓立比书,腓
+51,Colossians,歌罗西书,西
+52,I Thessalonians,帖撒罗尼迦前书,帖前
+53,II Thessalonians,帖撒罗尼迦后书,帖后
+54,I Timothy,提摩太前书,提前
+55,II Timothy,提摩太后书,提后
+56,Titus,提多书,多
+57,Philemon,腓利门书,门
+58,Hebrews,希伯来书,来
+59,James,雅各书,雅
+60,I Peter,彼得前书,彼前
+61,II Peter,彼得后书,彼后
+62,I John,约翰一书,约壹
+63,II John,约翰二书,约贰
+64,III John,约翰三书,约参
+65,Jude,犹大书,犹
+66,Revelation of John,启示录,启
