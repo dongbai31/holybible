@@ -24,9 +24,6 @@ Open-source multi-version Bible reader — searchable, with text-to-speech. 30+ 
 # 1. Install dependencies
 npm install
 
-# 2. Download Bible CSV data
-node scripts/download-bible-data.js
-
 # 3. Start dev server
 npm run dev
 ```
