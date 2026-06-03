@@ -84,7 +84,6 @@ holybible/
 | `npm run dev` | Start webpack dev server at :3000 |
 | `npm run build` | Production build to `dist/web/` |
 | `npm run deploy` | Build + deploy |
-| `node scripts/download-bible-data.js` | Download Bible CSV data for local dev |
 
 ## Data Sources
 
