@@ -1,0 +1,10 @@
+# Force LF line endings for all text files — consistent across Windows / macOS / Linux
+* text=auto eol=lf
+
+# Binary files
+*.png binary
+*.ico binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.sqlite binary
